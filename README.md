@@ -1,6 +1,6 @@
 # openbindings-ts
 
-> **Legacy implementation.** The maintained reference SDK is now [openbindings/sdk](https://github.com/openbindings/sdk), with a Rust engine and TypeScript/Wasm API. This repository preserves earlier APIs and supports consumers during migration. The successor is unpublished and does not yet replace every invocation, synthesis or binding-adapter workflow. See [the transition policy](LIFECYCLE.md).
+> **Not maintained.** This repository holds the TypeScript SDK released with OpenBindings 0.1 (tag `v0.1.0`). It receives no further changes. The maintained reference SDK is [openbindings/sdk](https://github.com/openbindings/sdk), with a Rust engine and a TypeScript/Wasm API.
 
 
 TypeScript SDK for the [OpenBindings](https://openbindings.com) specification. Parse, validate, resolve, and execute OpenBindings interfaces from TypeScript and JavaScript.
